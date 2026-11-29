@@ -2,10 +2,16 @@
 
 A full-stack MERN paper-trading platform for practicing Indian-equity trades with real-time simulated market data.
 
-Developed by Chetna Singh
+**Developed by Chetna Singh**
 
-**Live Demo:** [https://tradenest-paper-trading.vercel.app](https://tradenest-paper-trading.vercel.app)
-**Demo Video:**
+## Project Links
+
+| Resource | Link |
+| --- | --- |
+| Live Demo | [tradenest-paper-trading.vercel.app](https://tradenest-paper-trading.vercel.app) |
+| Demo Video |  |
+
+---
 
 <p align="left">
   <img alt="React" src="https://img.shields.io/badge/React-19.3.1-61DAFB?logo=react&logoColor=white">
@@ -160,7 +166,6 @@ stock-trading-simulator/
 │   ├── .env.example
 │   ├── vite.config.js
 │   └── package.json
-├── screenshots/
 └── README.md
 ```
 
@@ -323,19 +328,13 @@ Never add `MONGO_URI` or `JWT_SECRET` to Vercel; keep them only in Render's back
 
 The codebase does **not** currently include Helmet or an HTTP rate-limiting middleware. These would be recommended before a public production deployment.
 
-## Demo Credentials & Live Links
+## Demo Account
 
 > Create this disposable demo account through the app's sign-up page before sharing these credentials.
 
 | Item | Demo value |
 | --- | --- |
-| Live Demo | [https://tradenest-paper-trading.vercel.app](https://tradenest-paper-trading.vercel.app) |
 | Test User Email | `demo@tradenest.com` |
 | Test User Password | `TradeNestDemo2026!` |
-| Demo Video |  |
-| Dashboard Screenshot | [screenshots/dashboard.jpg](./screenshots/dashboard.jpg) |
-| Markets Screenshot | [screenshots/markets.jpg](./screenshots/markets.jpg) |
-| Portfolio Screenshot | [screenshots/portfolio.jpg](./screenshots/portfolio.jpg) |
-| Trade Confirmation Screenshot | [screenshots/trade-confirmation.jpg](./screenshots/trade-confirmation.jpg) |
 
 These are suggested demo credentials, not an account seeded by the application. Use them only for a disposable demo account and never reuse the password for a personal account.
