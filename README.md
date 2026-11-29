@@ -4,6 +4,9 @@ A full-stack MERN paper-trading platform for practicing Indian-equity trades wit
 
 Developed by Chetna Singh
 
+**Live Demo:** [https://tradenest-paper-trading.vercel.app](https://tradenest-paper-trading.vercel.app)
+**Demo Video:**
+
 <p align="left">
   <img alt="React" src="https://img.shields.io/badge/React-19.3.1-61DAFB?logo=react&logoColor=white">
   <img alt="Vite" src="https://img.shields.io/badge/Vite-8.3.6-646CFF?logo=vite&logoColor=white">
@@ -326,10 +329,10 @@ The codebase does **not** currently include Helmet or an HTTP rate-limiting midd
 
 | Item | Demo value |
 | --- | --- |
-| Live Demo | [https://YOUR-LIVE-DEMO-URL.com](https://YOUR-LIVE-DEMO-URL.com) |
+| Live Demo | [https://tradenest-paper-trading.vercel.app](https://tradenest-paper-trading.vercel.app) |
 | Test User Email | `demo@tradenest.com` |
 | Test User Password | `TradeNestDemo2026!` |
-| Test Admin | No admin account or role is implemented in the current codebase. |
+| Demo Video |  |
 | Dashboard Screenshot | [screenshots/dashboard.jpg](./screenshots/dashboard.jpg) |
 | Markets Screenshot | [screenshots/markets.jpg](./screenshots/markets.jpg) |
 | Portfolio Screenshot | [screenshots/portfolio.jpg](./screenshots/portfolio.jpg) |
