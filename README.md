@@ -9,7 +9,7 @@ A full-stack MERN paper-trading platform for practicing Indian-equity trades wit
 | Resource | Link |
 | --- | --- |
 | Live Demo | [tradenest-paper-trading.vercel.app](https://tradenest-paper-trading.vercel.app) |
-| Demo Video |  |
+| Demo Video | [Watch the TradeNest demo](./WhatsApp%20Video%202026-11-29%20at%2010.48.42%20PM.mp4) |
 
 ---
 
