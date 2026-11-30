@@ -9,7 +9,7 @@ A full-stack MERN paper-trading platform for practicing Indian-equity trades wit
 | Resource | Link |
 | --- | --- |
 | Live Demo | [tradenest-paper-trading.vercel.app](https://tradenest-paper-trading.vercel.app) |
-| Demo Video | [Watch the TradeNest demo](./WhatsApp%20Video%202026-11-29%20at%2010.48.42%20PM.mp4) |
+| Demo Video | [Watch the TradeNest demo](./demo%20video.mp4) |
 
 ---
 
@@ -42,7 +42,7 @@ TradeNest lets users create accounts, receive a virtual wallet balance, explore 
 - **Trade history:** Retrieves completed BUY/SELL records from MongoDB and supports PDF statement export through jsPDF and jsPDF-AutoTable.
 - **Real-time simulated market:** The server updates fifteen Indian-equity prices every 2.5 seconds and broadcasts snapshots with Socket.IO.
 - **Market exploration:** Provides searchable markets, stock detail views, live price history, market breadth, movement charts, and allocation charts.
-- **Personal watchlist:** Stores account-keyed watchlist selections in browser local storage; it is not synchronized through the backend.
+- **Personal watchlist:** Stores account-keyed watchlist selections in browser local storage.
 - **Interface personalization:** Includes responsive layouts, mobile navigation, and light/dark theme controls.
 
 ## System Architecture
@@ -274,7 +274,7 @@ npm run build
 npm run preview
 ```
 
-The Vite production bundle is generated in `frontend/dist/`. No Dockerfile or Docker Compose configuration is currently included, so Docker commands are not applicable.
+The Vite production bundle is generated in `frontend/dist/`.
 
 ### Backend tests
 
@@ -325,8 +325,6 @@ Never add `MONGO_URI` or `JWT_SECRET` to Vercel; keep them only in Render's back
 - **Database indexing:** The trade `user` ObjectId reference is indexed for user-specific portfolio queries.
 - **Money rounding:** Trade totals and P&L values are rounded before responses and persisted updates.
 - **Efficient market delivery:** Socket.IO broadcasts a full price snapshot at a fixed 2.5-second interval rather than opening external market-feed connections.
-
-The codebase does **not** currently include Helmet or an HTTP rate-limiting middleware. These would be recommended before a public production deployment.
 
 ## Demo Account
 
