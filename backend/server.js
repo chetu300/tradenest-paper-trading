@@ -4,6 +4,7 @@ const http = require("http");
 const { Server } = require("socket.io");
 const app = require("./app");
 const connectDB = require("./config/db");
+const ensureDemoAccount = require("./config/demoAccount");
 const { getPrices, startPriceEngine } = require("./sockets/priceEngine");
 
 const port = process.env.PORT || 5000;
@@ -24,6 +25,7 @@ io.on("connection", (socket) => {
 
 async function startServer() {
   await connectDB();
+  await ensureDemoAccount();
   startPriceEngine(io);
   server.listen(port, () => {
     console.log(`Stock simulator API listening on port ${port}`);

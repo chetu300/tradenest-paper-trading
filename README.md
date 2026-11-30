@@ -330,11 +330,11 @@ The codebase does **not** currently include Helmet or an HTTP rate-limiting midd
 
 ## Demo Account
 
-> Create this disposable demo account through the app's sign-up page before sharing these credentials.
+The backend creates this account on startup and restores its password to the value below. It is a shared, disposable account; its portfolio and trades may be changed by other demo users.
 
 | Item | Demo value |
 | --- | --- |
 | Test User Email | `demo@tradenest.com` |
 | Test User Password | `TradeNestDemo2026!` |
 
-These are suggested demo credentials, not an account seeded by the application. Use them only for a disposable demo account and never reuse the password for a personal account.
+Use these credentials only for the demo account and never reuse the password for a personal account.
