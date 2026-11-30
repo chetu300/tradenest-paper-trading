@@ -11,6 +11,17 @@ A full-stack MERN paper-trading platform for practicing Indian-equity trades wit
 | Live Demo | [tradenest-paper-trading.vercel.app](https://tradenest-paper-trading.vercel.app) |
 | Demo Video | [Watch the TradeNest demo](./demo%20video.mp4) |
 
+## Demo Account
+
+No signup needed: log in directly. The backend seeds this shared demo account on startup with the credentials below; its portfolio and trades may change.
+
+| Item | Demo value |
+| --- | --- |
+| Test User Email | `demo@tradenest.com` |
+| Test User Password | `TradeNestDemo2026!` |
+
+Use these credentials only for the demo account and never reuse the password for a personal account.
+
 ---
 
 <p align="left">
@@ -325,14 +336,3 @@ Never add `MONGO_URI` or `JWT_SECRET` to Vercel; keep them only in Render's back
 - **Database indexing:** The trade `user` ObjectId reference is indexed for user-specific portfolio queries.
 - **Money rounding:** Trade totals and P&L values are rounded before responses and persisted updates.
 - **Efficient market delivery:** Socket.IO broadcasts a full price snapshot at a fixed 2.5-second interval rather than opening external market-feed connections.
-
-## Demo Account
-
-No signup is needed: log in directly with these credentials. The backend creates this account on startup and restores its password to the value below. It is a shared, disposable account; its portfolio and trades may be changed by other demo users.
-
-| Item | Demo value |
-| --- | --- |
-| Test User Email | `demo@tradenest.com` |
-| Test User Password | `TradeNestDemo2026!` |
-
-Use these credentials only for the demo account and never reuse the password for a personal account.
