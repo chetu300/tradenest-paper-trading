@@ -44,6 +44,21 @@ Use these credentials only for the demo account and never reuse the password for
 
 TradeNest lets users create accounts, receive a virtual wallet balance, explore Indian-equity instruments, execute simulated buy and sell orders, and monitor portfolio performance. The backend maintains a server-generated price feed and persists accounts, holdings, and completed trades in MongoDB.
 
+## Screenshots
+
+<p align="center">
+  <img src="./screenshots/dashboard-chart-overview.png" alt="TCS price chart and portfolio dashboard" width="48%">
+  <img src="./screenshots/portfolio-market-overview.png" alt="Portfolio allocation and market movement overview" width="48%">
+</p>
+<p align="center">
+  <img src="./screenshots/dashboard.jpg" alt="TradeNest dashboard" width="48%">
+  <img src="./screenshots/markets.jpg" alt="TradeNest markets" width="48%">
+</p>
+<p align="center">
+  <img src="./screenshots/portfolio.jpg" alt="TradeNest portfolio" width="48%">
+  <img src="./screenshots/trade-confirmation.jpg" alt="TradeNest trade confirmation" width="48%">
+</p>
+
 ### Key Features
 
 - **Account authentication:** Registration and login, bcrypt password hashing, JWT issuance with a seven-day expiry, session restoration, and protected React routes.
@@ -129,10 +144,11 @@ Notable model rules include:
 ## Folder Structure
 
 ```text
-stock-trading-simulator/
+tradenest-paper-trading/
 ├── backend/
 │   ├── config/
-│   │   └── db.js
+│   │   ├── db.js
+│   │   └── demoAccount.js
 │   ├── controllers/
 │   │   ├── authController.js
 │   │   ├── portfolioController.js
@@ -149,6 +165,7 @@ stock-trading-simulator/
 │   ├── sockets/
 │   │   └── priceEngine.js
 │   ├── tests/
+│   │   ├── demoAccount.test.js
 │   │   └── trade.test.js
 │   ├── utils/
 │   │   └── stocks.js
@@ -177,6 +194,13 @@ stock-trading-simulator/
 │   ├── .env.example
 │   ├── vite.config.js
 │   └── package.json
+├── screenshots/
+│   ├── dashboard.jpg
+│   ├── dashboard-chart-overview.png
+│   ├── markets.jpg
+│   ├── portfolio.jpg
+│   ├── portfolio-market-overview.png
+│   └── trade-confirmation.jpg
 └── README.md
 ```
 
@@ -229,7 +253,7 @@ Socket.IO also exposes the `prices:update` event. A newly connected socket recei
 
 ```bash
 git clone https://github.com/chetu300/tradenest-paper-trading.git
-cd stock-trading-simulator
+cd tradenest-paper-trading
 ```
 
 ### 2. Configure and start MongoDB
@@ -237,6 +261,8 @@ cd stock-trading-simulator
 Start a local MongoDB instance, or create a MongoDB Atlas cluster and obtain a connection string.
 
 ### 3. Configure the backend
+
+From the repository root:
 
 ```bash
 cd backend
@@ -260,7 +286,7 @@ The API and Socket.IO server run at `http://localhost:5000` by default.
 
 ### 4. Configure and start the frontend
 
-Open a second terminal:
+Open a second terminal at the repository root:
 
 ```bash
 cd frontend
@@ -279,6 +305,8 @@ curl http://localhost:5000/api/health
 
 ### Production build
 
+From the repository root:
+
 ```bash
 cd frontend
 npm run build
@@ -288,6 +316,8 @@ npm run preview
 The Vite production bundle is generated in `frontend/dist/`.
 
 ### Backend tests
+
+From the repository root:
 
 ```bash
 cd backend
